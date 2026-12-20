@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Already Knew: did the AI predict it, or remember it?</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="sample" hidden>SAMPLE DATA. These AI answers are made up for testing the page.</p>
+<header>
+  <a class="brand" href="#play"><img src="logo.svg" alt="" width="30" height="30">Already Knew</a>
+  <nav><a href="#play">Play</a><a href="#results">Results</a><a href="#limits">Limits</a></nav>
+</header>
+<main>
+  <section id="play">
+    <h1>Did the AI predict the market, or <span class="bar">remember</span> it?</h1>
+    <p class="lead">An AI that has read the news up to 2023 can look brilliant at “predicting” 2020. Here is a real price with its name and dates blacked out. Make your call, then see what changes when the AI gets to see them.</p>
+    <div id="case">
+      <div class="file">
+        <dl>
+          <div><dt>Market</dt><dd id="market"></dd></div>
+          <div><dt>Months shown</dt><dd id="months"></dd></div>
+        </dl>
+        <svg id="chart" viewBox="0 0 640 260" role="img"></svg>
+        <p id="chartnote"></p>
+      </div>
+      <div class="ask">
+        <h2 id="step" tabindex="-1" aria-live="polite"></h2>
+        <div id="buttons"></div>
+        <ol id="calls"></ol>
+        <p id="verdict" aria-live="polite"></p>
+      </div>
+    </div>
+    <p id="tally"></p>
+  </section>
+
+  <section id="results">
+    <h2 id="finding"></h2>
+    <p id="findingtext"></p>
+    <figure>
+      <figcaption>Share of months called correctly</figcaption>
+      <svg id="gap" viewBox="0 0 640 300" role="img"></svg>
+    </figure>
+    <h3>A clue from a side check</h3>
+    <p id="quiztext"></p>
+    <p id="ruletext"></p>
+    <div class="scroll"><table id="table"></table></div>
+    <ul id="range" class="fine"></ul>
+  </section>
+
+  <section id="use">
+    <h2>Someone shows you an AI with an amazing track record</h2>
+    <ol>
+      <li><b>Ask for the AI’s cutoff date.</b> That is the last month it had read about.</li>
+      <li><b>Throw out every result before that date.</b> The AI may have known the answer.</li>
+      <li><b>Compare what is left with a simple rule,</b> such as “last month’s direction continues.”</li>
+    </ol>
+  </section>
+
+  <section id="limits">
+    <h2>What this can’t tell you</h2>
+    <ul>
+      <li>It tests one AI model, a compressed version of Llama 3.3 70B, on 12 monthly series: 7 exchange rates, 4 energy prices and the 10-year Treasury yield. Other models and stocks may differ.</li>
+      <li>There are only 35 months after the cutoff, and markets move together. An inconclusive result does not prove the AI has no memory of these markets.</li>
+      <li>A gap fits memory, but it isn’t proof. An AI also knows more in general about the years it read about, and <a href="https://doi.org/10.48550/arxiv.2608.02985">other researchers</a> warn that a before-and-after test can’t separate the two.</li>
+      <li>We made the AI answer “higher” or “lower” every time, even when it might have said it didn’t know.</li>
+      <li>The model’s maker lists December 2023 as the cutoff for its main training. Later tuning, before its December 2024 release, could have added facts from 2024.</li>
+      <li>Using monthly averages makes one month’s direction tend to carry into the next, so even a simple rule beats a coin flip. You can’t trade at a monthly average, and trading costs are not included.</li>
+    </ul>
+    <p><b>Education only. This is not investment advice.</b> Check any claim yourself before you use it with real money.</p>
+  </section>
+</main>
+<footer>
+  <p>A project by Jayden Ling with help from AI. Claude chose the design and wrote most of the code and text. Gemini reviewed the test plan and the result. It builds on Jayden’s earlier study, <a href="https://github.com/JLFinance25/date-label-leak">Date Label Leak</a>. Researchers documented this problem first; the README credits them.</p>
+  <p>Data: Board of Governors of the Federal Reserve System (H.10 and H.15, the latter through FRED) and the U.S. Energy Information Administration. Model: Llama 3.3 by Meta.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

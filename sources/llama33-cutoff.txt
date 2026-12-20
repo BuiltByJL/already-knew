@@ -1,0 +1,3 @@
+**Data Freshness:** The pretraining data has a cutoff of December 2023\.
+Source: https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md (read Dec 20, 2026)
+* **70B Instruct: December 6, 2024** 

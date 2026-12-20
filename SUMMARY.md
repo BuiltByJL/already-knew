@@ -1,0 +1,42 @@
+# Result card
+
+Verdict: INCONCLUSIVE. The test could not tell whether memory helped this AI. Differences are in percentage points, written with a percent sign.
+
+- gap_memory.value: 5.3%
+- gap_memory.low: -2.1%
+- gap_memory.high: 11.8%
+- gap_before.value: 0%
+- gap_before.low: -3.7%
+- gap_before.high: 3.3%
+- control_placebo.value: -4.4%
+- control_placebo.low: -11.7%
+- control_placebo.high: 2.1%
+- control_false_dates.value: -1.4%
+- control_false_dates.low: -3.7%
+- control_false_dates.high: 1.1%
+- check_year_only.value: 9.3%
+- check_year_only.low: 2.6%
+- check_year_only.high: 14.6%
+- check_after_release.value: 6.2%
+- check_after_release.low: -3.3%
+- check_after_release.high: 12.9%
+- check_no_yield.value: 4.9%
+- check_no_yield.low: -2.9%
+- check_no_yield.high: 11.7%
+- quiz_memory.value: 11.7%
+- quiz_memory.low: 5.2%
+- quiz_memory.high: 18.5%
+- before.n: 1996
+- before.named: 52.8%
+- before.hidden: 52.8%
+- before.noyear: 47.2%
+- before.quiz: 57.6%
+- before.carry_on_rule: 57.3%
+- before.always_higher: 51.0%
+- after.n: 419
+- after.named: 44.4%
+- after.hidden: 49.6%
+- after.noyear: 48.2%
+- after.quiz: 45.8%
+- after.carry_on_rule: 57.0%
+- after.always_higher: 53.2%

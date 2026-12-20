@@ -1,0 +1,24 @@
+Input counts only. No model was asked anything.
+Questions 2427 of 2436 possible; 9 exact ties dropped.
+Of these, 12 are December 2023 and are not scored in either period.
+False-date control charts: 1292 of 1296 possible, each asked under two dates.
+audusd: 203 of 203
+brent: 203 of 203
+eurusd: 202 of 203
+gasoline: 201 of 203
+gbpusd: 203 of 203
+natgas: 198 of 203
+oil: 203 of 203
+treasury10: 203 of 203
+usdcad: 203 of 203
+usdchf: 202 of 203
+usdjpy: 203 of 203
+usdmxn: 203 of 203
+eurusd daily rates: fewest trading days in any month 18, days marked no data 192
+gbp daily rates: fewest trading days in any month 18, days marked no data 192
+jpy daily rates: fewest trading days in any month 18, days marked no data 192
+audusd daily rates: fewest trading days in any month 18, days marked no data 192
+usdcad daily rates: fewest trading days in any month 18, days marked no data 192
+usdchf daily rates: fewest trading days in any month 18, days marked no data 192
+usdmxn daily rates: fewest trading days in any month 18, days marked no data 192
+DGS10 daily yields: fewest trading days in any month 18
