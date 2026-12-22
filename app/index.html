@@ -16,12 +16,12 @@
 <main>
   <section id="play">
     <h1>Did the AI predict the market, or <span class="bar">remember</span> it?</h1>
-    <p class="lead">An AI that has read the news up to 2023 can look brilliant at “predicting” 2020. Here is a real price with its name and dates blacked out. Make your call, then see what changes when the AI gets to see them.</p>
+    <p class="lead">An AI that has read the news up to 2023 can look brilliant at “predicting” 2020. Make your call on a real price, then see if the name and dates change the AI’s answer.</p>
     <div id="case">
       <div class="file">
         <dl>
           <div><dt>Market</dt><dd id="market"></dd></div>
-          <div><dt>Months shown</dt><dd id="months"></dd></div>
+          <div><dt>Months<span class="wide"> shown</span></dt><dd id="months"></dd></div>
         </dl>
         <svg id="chart" viewBox="0 0 640 260" role="img"></svg>
         <p id="chartnote"></p>
@@ -33,15 +33,39 @@
         <p id="verdict" aria-live="polite"></p>
       </div>
     </div>
+    <div id="finish" hidden>
+      <div class="file">
+        <h2 id="done" tabindex="-1">Your first five rounds</h2>
+        <ul id="scores"></ul>
+        <p>Five rounds is far too few to judge anyone, you or the AI.</p>
+      </div>
+      <div class="ask">
+        <h3>What the full test found</h3>
+        <p id="found"></p>
+        <h3>Checking an AI’s track record</h3>
+        <ol>
+          <li>Ask for its cutoff date.</li>
+          <li>Throw out every result before it.</li>
+          <li>Compare the rest with a simple rule.</li>
+        </ol>
+        <div id="again"></div>
+      </div>
+    </div>
     <p id="tally"></p>
   </section>
 
   <section id="results">
     <h2 id="finding"></h2>
     <p id="findingtext"></p>
+    <p id="countnote">Of the 2,427 questions we asked, 12 are from December 2023, the cutoff month itself, so they count in neither period.</p>
     <figure>
       <figcaption>Share of months called correctly</figcaption>
-      <svg id="gap" viewBox="0 0 640 300" role="img"></svg>
+      <ul id="legend">
+        <li><i class="square"></i>AI, name and dates hidden</li>
+        <li><i class="dot"></i>AI, name and dates shown</li>
+        <li><i class="tick"></i>Simple rule</li>
+      </ul>
+      <svg id="gap" viewBox="0 32 640 250" role="img"></svg>
     </figure>
     <h3>A clue from a side check</h3>
     <p id="quiztext"></p>
