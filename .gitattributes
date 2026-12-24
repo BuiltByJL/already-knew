@@ -1,0 +1,2 @@
+# Copy every file exactly as saved, so the locked fingerprints match on Windows.
+* -text
