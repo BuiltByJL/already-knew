@@ -35,8 +35,8 @@ function chart(open) {
   s += open ? `<line x1="${X(11)}" y1="${Y(v[11])}" x2="${X(12)}" y2="${Y(v[12])}" stroke="${color}" stroke-width="5"/><circle cx="${X(12)}" cy="${Y(v[12])}" r="8" fill="${color}"/>` : `<rect x="${X(12) - 20}" y="20" width="40" height="200" fill="#17181a"/>`;
   s += `<text x="14" y="250">${open ? month(back(row[1], 12)) : "Month 1"}</text><text x="626" y="250" text-anchor="end">${open ? month(row[1]) : "Month 13"}</text>`;
   $("chart").innerHTML = s;
-  $("chart").setAttribute("aria-label", open ? `${DATA.names[row[0]]}. The price went ${up ? "up" : "down"} in ${month(row[1])}.` : `A line of 12 monthly prices. It last moved ${row[4] === "H" ? "up" : "down"}. Month 13 is hidden.`);
-  $("chartnote").textContent = open ? `${DATA.units[row[0]]}. Last two months: ${v[11]} then ${v[12]}.` : "A real monthly average price. The last bar hides what happened next.";
+  $("chart").setAttribute("aria-label", open ? `${DATA.names[row[0]]}. It went ${up ? "up" : "down"} in ${month(row[1])}.` : `A line of 12 monthly averages. It last moved ${row[4] === "H" ? "up" : "down"}. Month 13 is hidden.`);
+  $("chartnote").textContent = open ? `${DATA.units[row[0]]}. Last two months: ${v[11]} then ${v[12]}.` : "A real monthly average. The last bar hides what happened next.";
 }
 
 function buttons(list, id = "buttons") {
@@ -63,7 +63,7 @@ function start() {
 }
 
 function blind(g) {
-  guess = g; $("step").textContent = "The AI saw the same blacked-out chart";
+  guess = g; $("step").textContent = "The AI got the same months as numbers, name hidden";
   $("calls").replaceChildren(call("You", g), call("AI, name and dates hidden", row[5]));
   buttons([["Show the AI the name and dates", reveal]]); show("step");
 }
